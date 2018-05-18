@@ -9,6 +9,6 @@ Aschenputtel は、モバマスPのためのモバマスブラウザです。
 * このアプリは非公式です。モバマスの規約により禁じられている不正ツール(いわゆるチートツール)にはあたらないよう注意を払ってはいますが、無保証です。あくまで無保証です。
 
 ## Contents
-* [Installation](../Installation) - Aschenputtelの導入と初期設定
-* [Keyboard shortcut keys](../Keyboard-shortcut-keys) - キーボードショートカットの一覧
-* [Toolbar and Menubar](../Toolbar-and-Menubar) - ツールバーとメニューバーのアイコン・アイテムの一覧
+* [Installation](./Installation) - Aschenputtelの導入と初期設定
+* [Keyboard shortcut keys](./Keyboard-shortcut-keys) - キーボードショートカットの一覧
+* [Toolbar and Menubar](./Toolbar-and-Menubar) - ツールバーとメニューバーのアイコン・アイテムの一覧
